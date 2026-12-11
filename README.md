@@ -1,13 +1,25 @@
 # Breyden Taylor / prompted365
 
-I build Ubiquity at Prompted LLC: the governance substrate for sovereign adaptive systems.
+I develop **Cybernetic Composition** at [Prompted LLC](https://promptedllc.com/): composing the feedback loops through which works, worlds and their makers change one another.
 
-Ubiquity helps AI harnesses know when to act, when to ask for human judgment, and how to turn that judgment into earned autonomy over time.
+A contact can become motion and sound. A visitor's movement can change a world. What a work reveals can change how the next one is made.
 
-Current public entry points:
+I created **Codefilm**, architected **Ubiquity**, and authored the original **Atrium** works. My work connects creative direction, systems architecture and implementation: interactive films, material and computational systems, and environments where people and agents build together while purpose, authorship and judgment remain consequential.
 
-- Context Grapple Gun — portable governance lifecycle for Claude Code, with cognitive pull requests, scoped promotion, and cross-session lesson compounding.
-- Prompted Research — governance substrate, trust telemetry, runtime governance, and AI-mediated work.
-- Prompted LLC — Ubiquity and the broader thesis of governed autonomy for sovereign adaptive systems.
+## Start with the work
 
-Sovereignty here does not mean isolation. It means agency survives amplification.
+- **[Enter Codefilm](https://codefilm.studio/)** — films, worlds and interfaces you can encounter and affect. The public entrance is *You Knocked It Off*.
+- **[Read the Cybernetic Composition paper](https://promptedllc.com/cybernetic-composition/paper/)** — the argument, implemented cases and technical evidence.
+- **[Explore the field guide](https://promptedllc.com/cybernetic-composition/field-guide/)** — living books and cards, instruments, mechanisms and the worlds they participate in.
+- **[Inspect Context Grapple Gun](https://github.com/prompted365/context-grapple-gun)** — a portable governance lifecycle that carries human-agent learning into reviewable operating structure. Its own release record governs installation and availability.
+- **[Explore Ubiquity](https://promptedllc.com/ubiquity/)** — the substrate for constructing and evolving sovereign adaptive worlds.
+
+## What I build
+
+Codefilm's working environments connect GPU-resident fleet state and direct drawing, procedural machines and assembly relationships, material appearance/contact/sound, device inputs and spatial interaction. Its production environment connects commissioned work, observation, judgment and reusable constructions so later work can inherit more than a finished asset.
+
+Cybernetic Composition is the wider practice. Governance and continuity keep the people, sources and decisions consequential as that practice grows.
+
+This account includes original projects, collaborations, experiments and forks. Each repository carries its own authorship, license and release status. Public experiences and selected technical work are available; the native Codefilm Studio is privately developed.
+
+[Founder and work](https://promptedllc.com/founder/) · [Research](https://promptedllc.com/research/) · [Bring a purpose or project](https://promptedllc.com/signal/) · [LinkedIn](https://www.linkedin.com/in/breyden-taylor/)
